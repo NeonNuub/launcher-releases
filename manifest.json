@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "serial": 63,
-  "generatedAt": "2026-11-29T19:30:24.0628961+00:00",
+  "serial": 64,
+  "generatedAt": "2026-11-29T19:46:42.7570423+00:00",
   "publisher": "NeonNuub",
   "apps": [
     {
@@ -211,13 +211,13 @@
       "accentColor": "#855CD6",
       "featured": true,
       "latest": {
-        "version": "1.9.22",
-        "releaseDate": "2026-11-29T19:30:10+00:00",
-        "releaseNotes": "FluxCode 1.9.22",
+        "version": "1.9.23",
+        "releaseDate": "2026-11-29T19:46:28+00:00",
+        "releaseNotes": "FluxCode 1.9.23",
         "package": {
-          "url": "https://github.com/NeonNuub/fluxcode-releases/releases/download/v1.9.22/FluxCode-win-Setup.exe",
-          "size": 16885270,
-          "sha256": "4b10a60395cfb19572578ed830f8d298ec3813c2a93279796d3eefdcc66e76c8",
+          "url": "https://github.com/NeonNuub/fluxcode-releases/releases/download/v1.9.23/FluxCode-win-Setup.exe",
+          "size": 16887544,
+          "sha256": "20776e0e54a91932a7536baca4d128a47616997983c97e3f4eb89dcd3372db2c",
           "type": "exe"
         },
         "requirements": {
